@@ -39,16 +39,6 @@ This dashboard solves these issues with a **centralized system**.
 - Sales teams  
 - Small businesses  
 
----
-
-## 🖥️ Screens Designed  
-
-### 🏠 Dashboard  
-![Dashboard](./dashboard.png)
-
-- Overview cards (Leads, Clients, Projects, Tasks)  
-- Performance insights  
-- Quick summary of activity  
 
 ---
 
